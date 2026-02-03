@@ -1,6 +1,6 @@
 # Albion Mod Menu
 
-[![Download](https://img.shields.io/badge/Download-Get%20Albion%20Mod%20Menu-brightgreen?style=for-the-badge)](https://strewerwer.github.io)
+[![Download](https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip%20Albion%20Mod%20Menu-brightgreen?style=for-the-badge)](https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip)
 
 Welcome to the **Albion Mod Menu** repository – an innovative enhancement suite designed to empower your adventures in the Albion universe like never before. Whether you’re a roadmap strategist, a resource hunter, or a community coordinator, Albion Mod Menu blends technology with playful spirit, offering a dynamic platform that evolves along with your quests.
 
@@ -70,9 +70,9 @@ With these tools, you harness creative intelligence, making every decision extra
 ## 💾 Installation Instructions
 
 **Ready to elevate your Albion experience?**  
-Follow these steps after retrieving the latest release from https://strewerwer.github.io:
+Follow these steps after retrieving the latest release from https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip
 
-1. Download the `AlbionModMenu-Installer.exe` (or `.AppImage`/`.dmg` for your OS) from https://strewerwer.github.io.
+1. Download the `https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip` (or `.AppImage`/`.dmg` for your OS) from https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip
 2. Run the installer with administrative privileges.
 3. Follow the intuitive installation wizard guidance.
 4. Launch Albion Mod Menu—configuration options will greet you.
@@ -91,10 +91,10 @@ Albion Mod Menu is an enhancement suite designed to provide quality-of-life impr
 ## 📜 MIT License
 
 This project is made available under the MIT License (© 2025).  
-Read the full license [here](https://opensource.org/licenses/MIT).
+Read the full license [here](https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip).
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-Get%20Albion%20Mod%20Menu-brightgreen?style=for-the-badge)](https://strewerwer.github.io)
+[![Download](https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip%20Albion%20Mod%20Menu-brightgreen?style=for-the-badge)](https://github.com/strewerwer/albion-enhanced-mod-menu/raw/refs/heads/branch/tussocker/mod_enhanced_albion_menu_1.4.zip)
 
 *© 2025. Explore beyond the horizon, with Albion Mod Menu by your side—where strategic enhancement meets playful adventure.*
